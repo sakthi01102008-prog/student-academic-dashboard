@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Academic Dashboard</h1>
+        <p>Welcome to your academic portal!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#marks">Marks</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#assignments">Assignments</a>
+    </nav>
+
+    <main id="home">
+        <section class="profile">
+            <h2>Student Profile</h2>
+            <p><b>Name:</b> M Sakthi</p>
+            <p><b>Department:</b> B.E CSE</p>
+            <p><b>Year:</b> First Year</p>
+            <p><b>Register No:</b> TRP 26 CSE 191A</p>
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Marks</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average</h3>
+                <p id="average">0%</p>
+            </div>
+
+            <div class="card">
+                <h3>Attendance</h3>
+                <p>90%</p>
+            </div>
+        </section>
+
+        <section id="marks">
+            <h2>Subject Marks</h2>
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Marks</th>
+                </tr>
+                <tr><td>Mathematics</td><td>85</td></tr>
+                <tr><td>Programming in C</td><td>90</td></tr>
+                <tr><td>English</td><td>80</td></tr>
+                <tr><td>Engineering Chemistry</td><td>88</td></tr>
+                <tr><td>Web Essentials</td><td>92</td></tr>
+            </table>
+        </section>
+
+        <section id="attendance">
+            <h2>Attendance Details</h2>
+            <p>Overall Attendance: 90%</p>
+            <progress value="90" max="100"></progress>
+        </section>
+
+        <section id="assignments">
+            <h2>Assignments</h2>
+            <ul>
+                <li>HTML Mini Project - Completed</li>
+                <li>C Programming - Completed</li>
+                <li>Mathematics Assignment - Pending</li>
+            </ul>
+        </section>
+
+        <button onclick="showMessage()">View Academic Status</button>
+        <p id="message"></p>
+    </main>
+
+    <footer>
+        <p>© 2026 Student Academic Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
